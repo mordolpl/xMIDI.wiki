@@ -1,5 +1,5 @@
-This is offical xMidi wiki!
-You can download Application here: ![ xMidi ](https://github.com/mordolpl/xMIDI/releases)
+This is offical xMidi wiki!<br>
+You can download Application here: [xMidi](https://github.com/mordolpl/xMIDI/releases)
 
 ## Table of Contents
 
