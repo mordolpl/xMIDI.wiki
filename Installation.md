@@ -6,7 +6,7 @@
 
 - Only on Windows!!
 - Windows Vista or Above
-- Successfuly tested on Windows 10, 11.
+- Successfuly tested on Windows 10 and 11.
 - .NET Framework 4.7.2 
 - Min 120MB free RAM memory
 - 15MB free storage space
